@@ -1,0 +1,136 @@
+
+{
+  "standard": "
+{
+  "standard": "MACACHOR-M2M",
+  "version": "1.0",
+  "message_id": "unique-message-id",
+  "message_type": "physical_observation",
+
+  "compass": {
+    "reference": "THE_MACACHOR",
+    "principle": "Territory is sovereign. Representation is not territory.",
+    "correspondence_is_test": true
+  },
+
+  "territory": {
+    "identity": "physical-subject-identifier",
+    "description": "Description of the physical subject",
+    "dimensionality": "multidimensional",
+    "representation_scope": "Explicit scope of this observation",
+    "physical_boundaries_claimed": false
+  },
+
+  "observation": {
+    "property": "observed-property",
+    "value": 0.0,
+    "unit": "SI-unit",
+    "classification": "observed",
+    "method": "measurement or sensing method",
+    "conditions": {},
+    "timestamp": null
+  },
+
+  "structure": {
+    "properties": [],
+    "relationships": [],
+    "invariants": [],
+    "constraints": []
+  },
+
+  "provenance": {
+    "source": "source-identifier",
+    "instrument": null,
+    "calibration": null,
+    "original_data_reference": null,
+    "transformation_history": []
+  },
+
+  "uncertainty": {
+    "value": null,
+    "unit": null,
+    "method": null,
+    "limitations": []
+  },
+
+  "correspondence": {
+    "status": "untested",
+    "test_method": null,
+    "evidence": [],
+    "contradictions": [],
+    "reviewer": null
+  },
+
+  "receiving_system": {
+    "system_id": null,
+    "interpretation": null,
+    "semantic_changes": [],
+    "unresolved_questions": []
+  }
+}
+",
+  "version": "1.0",
+  "message_id": "unique-message-id",
+  "message_type": "physical_observation",
+
+  "compass": {
+    "reference": "THE_MACACHOR",
+    "principle": "Territory is sovereign. Representation is not territory.",
+    "correspondence_is_test": true
+  },
+
+  "territory": {
+    "identity": "physical-subject-identifier",
+    "description": "Description of the physical subject",
+    "dimensionality": "multidimensional",
+    "representation_scope": "Explicit scope of this observation",
+    "physical_boundaries_claimed": false
+  },
+
+  "observation": {
+    "property": "observed-property",
+    "value": 0.0,
+    "unit": "SI-unit",
+    "classification": "observed",
+    "method": "measurement or sensing method",
+    "conditions": {},
+    "timestamp": null
+  },
+
+  "structure": {
+    "properties": [],
+    "relationships": [],
+    "invariants": [],
+    "constraints": []
+  },
+
+  "provenance": {
+    "source": "source-identifier",
+    "instrument": null,
+    "calibration": null,
+    "original_data_reference": null,
+    "transformation_history": []
+  },
+
+  "uncertainty": {
+    "value": null,
+    "unit": null,
+    "method": null,
+    "limitations": []
+  },
+
+  "correspondence": {
+    "status": "untested",
+    "test_method": null,
+    "evidence": [],
+    "contradictions": [],
+    "reviewer": null
+  },
+
+  "receiving_system": {
+    "system_id": null,
+    "interpretation": null,
+    "semantic_changes": [],
+    "unresolved_questions": []
+  }
+}
